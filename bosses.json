@@ -1,8 +1,21 @@
 {
-  "scannedAt": 1796315335061,
-  "generatedAt": "2026-12-03T16:29:20.497Z",
+  "scannedAt": 1796374726990,
+  "generatedAt": "2026-12-04T08:59:14.624Z",
   "count": 11,
   "bosses": [
+    {
+      "id": "bloom_crowned_stag",
+      "name": "Bloom Crowned Stag",
+      "map": "Bloomcrown Glade",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
+      "state": "alive",
+      "level": 25,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
     {
       "id": "lotus_maw_matriarch",
       "name": "Lotus Maw Matriarch",
@@ -30,6 +43,32 @@
       "remainingMs": null
     },
     {
+      "id": "tempest_kite_empress",
+      "name": "Tempest Kite Empress",
+      "map": "Tempest Aerie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/tempest_kite_empress/idle/0.png",
+      "state": "alive",
+      "level": 70,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "opal_weaver_queen",
+      "name": "Opal Weaver Queen",
+      "map": "Opalweb Grotto",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
+      "state": "alive",
+      "level": 80,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
       "id": "vale_warden",
       "name": "Vale Warden",
       "map": "Warden's Seat",
@@ -40,6 +79,19 @@
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "sky_sentinel",
+      "name": "Sky Sentinel",
+      "map": "Cloudspire Ruins",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
+      "state": "alive",
+      "level": 72,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 1200000,
       "remainingMs": null
     },
     {
@@ -56,6 +108,19 @@
       "remainingMs": null
     },
     {
+      "id": "cinder_plume_roc",
+      "name": "Cinder Plume Roc",
+      "map": "Cinder Eyrie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "state": "dead",
+      "level": 36,
+      "killer": "Bento",
+      "respawnAt": 1796374770565,
+      "intervalMs": 10800000,
+      "remainingMs": 35389
+    },
+    {
       "id": "dusk_herald",
       "name": "Dusk Herald",
       "map": "Duskgate Pass",
@@ -64,22 +129,9 @@
       "state": "dead",
       "level": 47,
       "killer": null,
-      "respawnAt": 1796315511342,
+      "respawnAt": 1796375441510,
       "intervalMs": 1200000,
-      "remainingMs": 153768
-    },
-    {
-      "id": "sky_sentinel",
-      "name": "Sky Sentinel",
-      "map": "Cloudspire Ruins",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
-      "state": "dead",
-      "level": 72,
-      "killer": null,
-      "respawnAt": 1796316246932,
-      "intervalMs": 1199999,
-      "remainingMs": 886841
+      "remainingMs": 690131
     },
     {
       "id": "prism_shell_sovereign",
@@ -90,61 +142,9 @@
       "state": "dead",
       "level": 25,
       "killer": "Wuttt",
-      "respawnAt": 1796316306817,
+      "respawnAt": 1796375857163,
       "intervalMs": 10800000,
-      "remainingMs": 966686
-    },
-    {
-      "id": "bloom_crowned_stag",
-      "name": "Bloom Crowned Stag",
-      "map": "Bloomcrown Glade",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
-      "state": "dead",
-      "level": 25,
-      "killer": "Wuttt",
-      "respawnAt": 1796316972535,
-      "intervalMs": 10800000,
-      "remainingMs": 1634922
-    },
-    {
-      "id": "tempest_kite_empress",
-      "name": "Tempest Kite Empress",
-      "map": "Tempest Aerie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/tempest_kite_empress/idle/0.png",
-      "state": "dead",
-      "level": 70,
-      "killer": "AliciaZ",
-      "respawnAt": 1796319754757,
-      "intervalMs": 10800000,
-      "remainingMs": 4404616
-    },
-    {
-      "id": "opal_weaver_queen",
-      "name": "Opal Weaver Queen",
-      "map": "Opalweb Grotto",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
-      "state": "dead",
-      "level": 80,
-      "killer": "sacashkai",
-      "respawnAt": 1796320388081,
-      "intervalMs": 10800000,
-      "remainingMs": 5035460
-    },
-    {
-      "id": "cinder_plume_roc",
-      "name": "Cinder Plume Roc",
-      "map": "Cinder Eyrie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
-      "state": "dead",
-      "level": 36,
-      "killer": "Vanko",
-      "respawnAt": 1796322144172,
-      "intervalMs": 10800000,
-      "remainingMs": 6801547
+      "remainingMs": 1124662
     }
   ],
   "worldBoss": {
