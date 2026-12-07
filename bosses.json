@@ -1,16 +1,29 @@
 {
-  "scannedAt": 1796609139569,
-  "generatedAt": "2026-12-07T02:06:08.713Z",
+  "scannedAt": 1796642597976,
+  "generatedAt": "2026-12-07T11:23:44.109Z",
   "count": 11,
   "bosses": [
     {
-      "id": "lotus_maw_matriarch",
-      "name": "Lotus Maw Matriarch",
-      "map": "Lotus Hollow",
+      "id": "bloom_crowned_stag",
+      "name": "Bloom Crowned Stag",
+      "map": "Bloomcrown Glade",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
       "state": "alive",
-      "level": 40,
+      "level": 25,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "prism_shell_sovereign",
+      "name": "Prism Shell Sovereign",
+      "map": "Ancient Ruins",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
+      "state": "alive",
+      "level": 25,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -30,13 +43,13 @@
       "remainingMs": null
     },
     {
-      "id": "tempest_kite_empress",
-      "name": "Tempest Kite Empress",
-      "map": "Tempest Aerie",
+      "id": "opal_weaver_queen",
+      "name": "Opal Weaver Queen",
+      "map": "Opalweb Grotto",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/tempest_kite_empress/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
       "state": "alive",
-      "level": 70,
+      "level": 80,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -90,22 +103,9 @@
       "state": "dead",
       "level": 47,
       "killer": null,
-      "respawnAt": 1796609809926,
-      "intervalMs": 1200001,
-      "remainingMs": 644639
-    },
-    {
-      "id": "prism_shell_sovereign",
-      "name": "Prism Shell Sovereign",
-      "map": "Ancient Ruins",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
-      "state": "dead",
-      "level": 25,
-      "killer": "HOK",
-      "respawnAt": 1796610567163,
-      "intervalMs": 10800000,
-      "remainingMs": 1421928
+      "respawnAt": 1796642958987,
+      "intervalMs": 1200006,
+      "remainingMs": 337898
     },
     {
       "id": "cinder_plume_roc",
@@ -115,49 +115,49 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
       "state": "dead",
       "level": 36,
-      "killer": "HOK",
-      "respawnAt": 1796611319689,
+      "killer": "Bento",
+      "respawnAt": 1796647197553,
       "intervalMs": 10800000,
-      "remainingMs": 2171586
+      "remainingMs": 4591820
     },
     {
-      "id": "bloom_crowned_stag",
-      "name": "Bloom Crowned Stag",
-      "map": "Bloomcrown Glade",
+      "id": "tempest_kite_empress",
+      "name": "Tempest Kite Empress",
+      "map": "Tempest Aerie",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/tempest_kite_empress/idle/0.png",
       "state": "dead",
-      "level": 25,
-      "killer": "HEISENBERG",
-      "respawnAt": 1796619469017,
+      "level": 70,
+      "killer": "Rc100",
+      "respawnAt": 1796647254368,
       "intervalMs": 10800000,
-      "remainingMs": 10326583
+      "remainingMs": 4640918
     },
     {
-      "id": "opal_weaver_queen",
-      "name": "Opal Weaver Queen",
-      "map": "Opalweb Grotto",
+      "id": "lotus_maw_matriarch",
+      "name": "Lotus Maw Matriarch",
+      "map": "Lotus Hollow",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
       "state": "dead",
-      "level": 80,
-      "killer": "HOK",
-      "respawnAt": 1796619511290,
+      "level": 40,
+      "killer": "Bento",
+      "respawnAt": 1796650362858,
       "intervalMs": 10800000,
-      "remainingMs": 10351800
+      "remainingMs": 7754556
     }
   ],
   "worldBoss": {
-    "id": "wbn-1796634000000",
+    "id": "wbn-1796657400000",
     "state": "idle",
-    "startAt": 1796634000000,
+    "startAt": 1796657400000,
     "endsAt": 0,
-    "nextAt": 1796634000000,
+    "nextAt": 1796657400000,
     "fighters": 0
   },
   "worldBossLast": {
-    "at": 1796571486067,
-    "seconds": 484,
-    "fighters": 358
+    "at": 1796634484126,
+    "seconds": 482,
+    "fighters": 250
   }
 }
