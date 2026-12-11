@@ -1,8 +1,34 @@
 {
-  "scannedAt": 1796958250126,
-  "generatedAt": "2026-12-11T03:04:34.769Z",
+  "scannedAt": 1797016765561,
+  "generatedAt": "2026-12-11T19:19:53.894Z",
   "count": 11,
   "bosses": [
+    {
+      "id": "prism_shell_sovereign",
+      "name": "Prism Shell Sovereign",
+      "map": "Ancient Ruins",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
+      "state": "alive",
+      "level": 25,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "cinder_plume_roc",
+      "name": "Cinder Plume Roc",
+      "map": "Cinder Eyrie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "state": "alive",
+      "level": 36,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
     {
       "id": "lotus_maw_matriarch",
       "name": "Lotus Maw Matriarch",
@@ -69,6 +95,19 @@
       "remainingMs": null
     },
     {
+      "id": "sky_sentinel",
+      "name": "Sky Sentinel",
+      "map": "Cloudspire Ruins",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
+      "state": "alive",
+      "level": 72,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 1200000,
+      "remainingMs": null
+    },
+    {
       "id": "vale_keeper",
       "name": "Vale Keeper",
       "map": "Ancient Ruins",
@@ -77,9 +116,9 @@
       "state": "dead",
       "level": 22,
       "killer": null,
-      "respawnAt": 1796958365272,
-      "intervalMs": 1200000,
-      "remainingMs": 110288
+      "respawnAt": 1797017432982,
+      "intervalMs": 1199748,
+      "remainingMs": 661794
     },
     {
       "id": "dusk_herald",
@@ -90,35 +129,9 @@
       "state": "dead",
       "level": 47,
       "killer": null,
-      "respawnAt": 1796958664757,
+      "respawnAt": 1797017528709,
       "intervalMs": 1200000,
-      "remainingMs": 392808
-    },
-    {
-      "id": "sky_sentinel",
-      "name": "Sky Sentinel",
-      "map": "Cloudspire Ruins",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
-      "state": "dead",
-      "level": 72,
-      "killer": null,
-      "respawnAt": 1796958979233,
-      "intervalMs": 1199447,
-      "remainingMs": 704861
-    },
-    {
-      "id": "prism_shell_sovereign",
-      "name": "Prism Shell Sovereign",
-      "map": "Ancient Ruins",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
-      "state": "dead",
-      "level": 25,
-      "killer": "Wuttt",
-      "respawnAt": 1796963392646,
-      "intervalMs": 10800000,
-      "remainingMs": 5137662
+      "remainingMs": 738077
     },
     {
       "id": "bloom_crowned_stag",
@@ -128,36 +141,23 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
       "state": "dead",
       "level": 25,
-      "killer": "ทําไมถึง",
-      "respawnAt": 1796968075640,
+      "killer": "wuttichai",
+      "respawnAt": 1797022546613,
       "intervalMs": 10800000,
-      "remainingMs": 9823062
-    },
-    {
-      "id": "cinder_plume_roc",
-      "name": "Cinder Plume Roc",
-      "map": "Cinder Eyrie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
-      "state": "dead",
-      "level": 36,
-      "killer": "ทําไมถึง",
-      "respawnAt": 1796968780824,
-      "intervalMs": 10800000,
-      "remainingMs": 10523401
+      "remainingMs": 5778218
     }
   ],
   "worldBoss": {
-    "id": "wbn-1796979600000",
+    "id": "wbn-1797066000000",
     "state": "idle",
-    "startAt": 1796979600000,
+    "startAt": 1797066000000,
     "endsAt": 0,
-    "nextAt": 1796979600000,
+    "nextAt": 1797066000000,
     "fighters": 0
   },
   "worldBossLast": {
-    "at": 1796926177092,
-    "seconds": 483,
-    "fighters": 139
+    "at": 1797003464029,
+    "seconds": 462,
+    "fighters": 253
   }
 }
