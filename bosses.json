@@ -1,47 +1,8 @@
 {
-  "scannedAt": 1797407509113,
-  "generatedAt": "2026-12-16T07:52:13.718Z",
+  "scannedAt": 1797445639504,
+  "generatedAt": "2026-12-16T18:27:44.103Z",
   "count": 11,
   "bosses": [
-    {
-      "id": "bloom_crowned_stag",
-      "name": "Bloom Crowned Stag",
-      "map": "Bloomcrown Glade",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
-      "state": "alive",
-      "level": 25,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
-    {
-      "id": "cinder_plume_roc",
-      "name": "Cinder Plume Roc",
-      "map": "Cinder Eyrie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
-      "state": "alive",
-      "level": 36,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
-    {
-      "id": "lotus_maw_matriarch",
-      "name": "Lotus Maw Matriarch",
-      "map": "Lotus Hollow",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
-      "state": "alive",
-      "level": 40,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
     {
       "id": "aurora_antler_regent",
       "name": "Aurora Antler Regent",
@@ -69,19 +30,6 @@
       "remainingMs": null
     },
     {
-      "id": "opal_weaver_queen",
-      "name": "Opal Weaver Queen",
-      "map": "Opalweb Grotto",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
-      "state": "alive",
-      "level": 80,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
-    {
       "id": "vale_warden",
       "name": "Vale Warden",
       "map": "Warden's Seat",
@@ -92,6 +40,19 @@
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "dusk_herald",
+      "name": "Dusk Herald",
+      "map": "Duskgate Pass",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/dusk_herald/idle/0.png",
+      "state": "alive",
+      "level": 47,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 1200000,
       "remainingMs": null
     },
     {
@@ -108,19 +69,6 @@
       "remainingMs": null
     },
     {
-      "id": "dusk_herald",
-      "name": "Dusk Herald",
-      "map": "Duskgate Pass",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/dusk_herald/idle/0.png",
-      "state": "dead",
-      "level": 47,
-      "killer": null,
-      "respawnAt": 1797407862143,
-      "intervalMs": 1199197,
-      "remainingMs": 331194
-    },
-    {
       "id": "vale_keeper",
       "name": "Vale Keeper",
       "map": "Ancient Ruins",
@@ -129,9 +77,22 @@
       "state": "dead",
       "level": 22,
       "killer": null,
-      "respawnAt": 1797407913303,
-      "intervalMs": 1200000,
-      "remainingMs": 399283
+      "respawnAt": 1797446218546,
+      "intervalMs": 1199999,
+      "remainingMs": 574153
+    },
+    {
+      "id": "opal_weaver_queen",
+      "name": "Opal Weaver Queen",
+      "map": "Opalweb Grotto",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
+      "state": "dead",
+      "level": 80,
+      "killer": "BataSAY",
+      "respawnAt": 1797446670016,
+      "intervalMs": 10800000,
+      "remainingMs": 1013546
     },
     {
       "id": "prism_shell_sovereign",
@@ -141,23 +102,62 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
       "state": "dead",
       "level": 25,
-      "killer": "Wuttt",
-      "respawnAt": 1797418118926,
+      "killer": "xDGx",
+      "respawnAt": 1797449417887,
       "intervalMs": 10800000,
-      "remainingMs": 10604906
+      "remainingMs": 3773494
+    },
+    {
+      "id": "lotus_maw_matriarch",
+      "name": "Lotus Maw Matriarch",
+      "map": "Lotus Hollow",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
+      "state": "dead",
+      "level": 40,
+      "killer": "SAY",
+      "respawnAt": 1797450485562,
+      "intervalMs": 10800000,
+      "remainingMs": 4836360
+    },
+    {
+      "id": "bloom_crowned_stag",
+      "name": "Bloom Crowned Stag",
+      "map": "Bloomcrown Glade",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
+      "state": "dead",
+      "level": 25,
+      "killer": "xDGx",
+      "respawnAt": 1797454689313,
+      "intervalMs": 10800000,
+      "remainingMs": 9047325
+    },
+    {
+      "id": "cinder_plume_roc",
+      "name": "Cinder Plume Roc",
+      "map": "Cinder Eyrie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "state": "dead",
+      "level": 36,
+      "killer": "xDGx",
+      "respawnAt": 1797455380956,
+      "intervalMs": 10800000,
+      "remainingMs": 9734142
     }
   ],
   "worldBoss": {
-    "id": "wbn-1797411600000",
+    "id": "wbn-1797498000000",
     "state": "idle",
-    "startAt": 1797411600000,
+    "startAt": 1797498000000,
     "endsAt": 0,
-    "nextAt": 1797411600000,
+    "nextAt": 1797498000000,
     "fighters": 0
   },
   "worldBossLast": {
-    "at": 1797349053212,
-    "seconds": 451,
-    "fighters": 255
+    "at": 1797435457575,
+    "seconds": 455,
+    "fighters": 288
   }
 }
