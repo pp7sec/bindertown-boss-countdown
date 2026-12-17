@@ -1,8 +1,21 @@
 {
-  "scannedAt": 1797488366192,
-  "generatedAt": "2026-12-17T06:19:53.040Z",
+  "scannedAt": 1797513999955,
+  "generatedAt": "2026-12-17T13:27:04.709Z",
   "count": 11,
   "bosses": [
+    {
+      "id": "bloom_crowned_stag",
+      "name": "Bloom Crowned Stag",
+      "map": "Bloomcrown Glade",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
+      "state": "alive",
+      "level": 25,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
     {
       "id": "cinder_plume_roc",
       "name": "Cinder Plume Roc",
@@ -11,6 +24,19 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
       "state": "alive",
       "level": 36,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "lotus_maw_matriarch",
+      "name": "Lotus Maw Matriarch",
+      "map": "Lotus Hollow",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
+      "state": "alive",
+      "level": 40,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -100,25 +126,12 @@
       "map": "Ancient Ruins",
       "channel": 10,
       "sprite": "https://play.bindertowngame.com/sprites/mob/vale_keeper/idle/0.png",
-      "state": "dead",
+      "state": "alive",
       "level": 22,
       "killer": null,
-      "respawnAt": 1797489165016,
-      "intervalMs": 1199033,
-      "remainingMs": 793538
-    },
-    {
-      "id": "bloom_crowned_stag",
-      "name": "Bloom Crowned Stag",
-      "map": "Bloomcrown Glade",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
-      "state": "dead",
-      "level": 25,
-      "killer": "VollSJllSJ",
-      "respawnAt": 1797492098531,
-      "intervalMs": 10800000,
-      "remainingMs": 3729656
+      "respawnAt": null,
+      "intervalMs": 1200000,
+      "remainingMs": null
     },
     {
       "id": "prism_shell_sovereign",
@@ -129,35 +142,22 @@
       "state": "dead",
       "level": 25,
       "killer": "xDGx",
-      "respawnAt": 1797492951263,
+      "respawnAt": 1797517317807,
       "intervalMs": 10800000,
-      "remainingMs": 4579785
-    },
-    {
-      "id": "lotus_maw_matriarch",
-      "name": "Lotus Maw Matriarch",
-      "map": "Lotus Hollow",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
-      "state": "dead",
-      "level": 40,
-      "killer": "SAY",
-      "respawnAt": 1797497686722,
-      "intervalMs": 10800000,
-      "remainingMs": 9309946
+      "remainingMs": 3312953
     }
   ],
   "worldBoss": {
-    "id": "wbn-1797498000000",
+    "id": "wbn-1797521400000",
     "state": "idle",
-    "startAt": 1797498000000,
+    "startAt": 1797521400000,
     "endsAt": 0,
-    "nextAt": 1797498000000,
+    "nextAt": 1797521400000,
     "fighters": 0
   },
   "worldBossLast": {
-    "at": 1797435457575,
-    "seconds": 455,
-    "fighters": 288
+    "at": 1797498466249,
+    "seconds": 464,
+    "fighters": 196
   }
 }
