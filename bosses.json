@@ -1,16 +1,29 @@
 {
-  "scannedAt": 1797618303844,
-  "generatedAt": "2026-12-18T18:25:30.012Z",
+  "scannedAt": 1797632058309,
+  "generatedAt": "2026-12-18T22:14:45.088Z",
   "count": 11,
   "bosses": [
     {
-      "id": "prism_shell_sovereign",
-      "name": "Prism Shell Sovereign",
-      "map": "Ancient Ruins",
+      "id": "bloom_crowned_stag",
+      "name": "Bloom Crowned Stag",
+      "map": "Bloomcrown Glade",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
       "state": "alive",
       "level": 25,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "cinder_plume_roc",
+      "name": "Cinder Plume Roc",
+      "map": "Cinder Eyrie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "state": "alive",
+      "level": 36,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -100,38 +113,12 @@
       "map": "Ancient Ruins",
       "channel": 10,
       "sprite": "https://play.bindertowngame.com/sprites/mob/vale_keeper/idle/0.png",
-      "state": "dead",
+      "state": "alive",
       "level": 22,
       "killer": null,
-      "respawnAt": 1797619072508,
-      "intervalMs": 1199601,
-      "remainingMs": 763467
-    },
-    {
-      "id": "cinder_plume_roc",
-      "name": "Cinder Plume Roc",
-      "map": "Cinder Eyrie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
-      "state": "dead",
-      "level": 36,
-      "killer": "VARARKM",
-      "respawnAt": 1797619855227,
-      "intervalMs": 10800000,
-      "remainingMs": 1543617
-    },
-    {
-      "id": "bloom_crowned_stag",
-      "name": "Bloom Crowned Stag",
-      "map": "Bloomcrown Glade",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
-      "state": "dead",
-      "level": 25,
-      "killer": "VARARKM",
-      "respawnAt": 1797620538007,
-      "intervalMs": 10800000,
-      "remainingMs": 2231542
+      "respawnAt": null,
+      "intervalMs": 1200000,
+      "remainingMs": null
     },
     {
       "id": "opal_weaver_queen",
@@ -141,10 +128,23 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
       "state": "dead",
       "level": 80,
-      "killer": "VARARKM",
-      "respawnAt": 1797621425667,
+      "killer": "เลียxี",
+      "respawnAt": 1797633627675,
       "intervalMs": 10800000,
-      "remainingMs": 3103786
+      "remainingMs": 1550879
+    },
+    {
+      "id": "prism_shell_sovereign",
+      "name": "Prism Shell Sovereign",
+      "map": "Ancient Ruins",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
+      "state": "dead",
+      "level": 25,
+      "killer": "Wuttt",
+      "respawnAt": 1797640759296,
+      "intervalMs": 10800000,
+      "remainingMs": 8695611
     }
   ],
   "worldBoss": {
