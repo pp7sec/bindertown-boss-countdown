@@ -1,6 +1,6 @@
 {
-  "scannedAt": 1797557717708,
-  "generatedAt": "2026-12-18T01:35:42.588Z",
+  "scannedAt": 1797577650458,
+  "generatedAt": "2026-12-18T07:07:56.508Z",
   "count": 11,
   "bosses": [
     {
@@ -37,6 +37,32 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
       "state": "alive",
       "level": 36,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "lotus_maw_matriarch",
+      "name": "Lotus Maw Matriarch",
+      "map": "Lotus Hollow",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
+      "state": "alive",
+      "level": 40,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "aurora_antler_regent",
+      "name": "Aurora Antler Regent",
+      "map": "Aurora Hollow",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/aurora_antler_regent/idle/0.png",
+      "state": "alive",
+      "level": 58,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -95,19 +121,6 @@
       "remainingMs": null
     },
     {
-      "id": "sky_sentinel",
-      "name": "Sky Sentinel",
-      "map": "Cloudspire Ruins",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
-      "state": "dead",
-      "level": 72,
-      "killer": null,
-      "respawnAt": 1797558143046,
-      "intervalMs": 1199043,
-      "remainingMs": 400861
-    },
-    {
       "id": "dusk_herald",
       "name": "Dusk Herald",
       "map": "Duskgate Pass",
@@ -116,35 +129,22 @@
       "state": "dead",
       "level": 47,
       "killer": null,
-      "respawnAt": 1797558918353,
-      "intervalMs": 1199367,
-      "remainingMs": 1178593
+      "respawnAt": 1797578606574,
+      "intervalMs": 1199900,
+      "remainingMs": 933069
     },
     {
-      "id": "lotus_maw_matriarch",
-      "name": "Lotus Maw Matriarch",
-      "map": "Lotus Hollow",
+      "id": "sky_sentinel",
+      "name": "Sky Sentinel",
+      "map": "Cloudspire Ruins",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
       "state": "dead",
-      "level": 40,
-      "killer": "BataSAY",
-      "respawnAt": 1797561174489,
-      "intervalMs": 10800000,
-      "remainingMs": 3446889
-    },
-    {
-      "id": "aurora_antler_regent",
-      "name": "Aurora Antler Regent",
-      "map": "Aurora Hollow",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/aurora_antler_regent/idle/0.png",
-      "state": "dead",
-      "level": 58,
-      "killer": "Dark lord",
-      "respawnAt": 1797567490386,
-      "intervalMs": 10800000,
-      "remainingMs": 9760350
+      "level": 72,
+      "killer": null,
+      "respawnAt": 1797578804524,
+      "intervalMs": 1199999,
+      "remainingMs": 1128452
     }
   ],
   "worldBoss": {
