@@ -1,6 +1,6 @@
 {
-  "scannedAt": 1797731238550,
-  "generatedAt": "2026-12-20T01:47:46.454Z",
+  "scannedAt": 1797750452281,
+  "generatedAt": "2026-12-20T07:07:58.430Z",
   "count": 11,
   "bosses": [
     {
@@ -30,32 +30,6 @@
       "remainingMs": null
     },
     {
-      "id": "cinder_plume_roc",
-      "name": "Cinder Plume Roc",
-      "map": "Cinder Eyrie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
-      "state": "alive",
-      "level": 36,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
-    {
-      "id": "aurora_antler_regent",
-      "name": "Aurora Antler Regent",
-      "map": "Aurora Hollow",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/aurora_antler_regent/idle/0.png",
-      "state": "alive",
-      "level": 58,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
-    {
       "id": "tempest_kite_empress",
       "name": "Tempest Kite Empress",
       "map": "Tempest Aerie",
@@ -69,29 +43,29 @@
       "remainingMs": null
     },
     {
-      "id": "opal_weaver_queen",
-      "name": "Opal Weaver Queen",
-      "map": "Opalweb Grotto",
+      "id": "dusk_herald",
+      "name": "Dusk Herald",
+      "map": "Duskgate Pass",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/dusk_herald/idle/0.png",
       "state": "alive",
-      "level": 80,
+      "level": 47,
       "killer": null,
       "respawnAt": null,
-      "intervalMs": 10800000,
+      "intervalMs": 1200000,
       "remainingMs": null
     },
     {
-      "id": "vale_warden",
-      "name": "Vale Warden",
-      "map": "Warden's Seat",
+      "id": "sky_sentinel",
+      "name": "Sky Sentinel",
+      "map": "Cloudspire Ruins",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
       "state": "alive",
-      "level": 99,
+      "level": 72,
       "killer": null,
       "respawnAt": null,
-      "intervalMs": 10800000,
+      "intervalMs": 1200000,
       "remainingMs": null
     },
     {
@@ -108,30 +82,17 @@
       "remainingMs": null
     },
     {
-      "id": "dusk_herald",
-      "name": "Dusk Herald",
-      "map": "Duskgate Pass",
+      "id": "aurora_antler_regent",
+      "name": "Aurora Antler Regent",
+      "map": "Aurora Hollow",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/dusk_herald/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/aurora_antler_regent/idle/0.png",
       "state": "dead",
-      "level": 47,
-      "killer": null,
-      "respawnAt": 1797731311432,
-      "intervalMs": 1198172,
-      "remainingMs": 48184
-    },
-    {
-      "id": "sky_sentinel",
-      "name": "Sky Sentinel",
-      "map": "Cloudspire Ruins",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
-      "state": "dead",
-      "level": 72,
-      "killer": null,
-      "respawnAt": 1797731401215,
-      "intervalMs": 1199091,
-      "remainingMs": 135264
+      "level": 58,
+      "killer": "ナハトファウスト",
+      "respawnAt": 1797750482316,
+      "intervalMs": 10800000,
+      "remainingMs": 17110
     },
     {
       "id": "lotus_maw_matriarch",
@@ -141,10 +102,49 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
       "state": "dead",
       "level": 40,
-      "killer": "Wuttt",
-      "respawnAt": 1797731745527,
+      "killer": "ナハトファウスト",
+      "respawnAt": 1797751295396,
       "intervalMs": 10800000,
-      "remainingMs": 495947
+      "remainingMs": 832751
+    },
+    {
+      "id": "cinder_plume_roc",
+      "name": "Cinder Plume Roc",
+      "map": "Cinder Eyrie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "state": "dead",
+      "level": 36,
+      "killer": "ナハトファウスト",
+      "respawnAt": 1797751938492,
+      "intervalMs": 10800000,
+      "remainingMs": 1478425
+    },
+    {
+      "id": "opal_weaver_queen",
+      "name": "Opal Weaver Queen",
+      "map": "Opalweb Grotto",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
+      "state": "dead",
+      "level": 80,
+      "killer": "ChiCkie.",
+      "respawnAt": 1797756683026,
+      "intervalMs": 10800000,
+      "remainingMs": 6212685
+    },
+    {
+      "id": "vale_warden",
+      "name": "Vale Warden",
+      "map": "Warden's Seat",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
+      "state": "dead",
+      "level": 99,
+      "killer": "ChiCkie.",
+      "respawnAt": 1797757949188,
+      "intervalMs": 10800000,
+      "remainingMs": 7476294
     }
   ],
   "worldBoss": {
