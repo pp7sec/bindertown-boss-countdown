@@ -1,6 +1,6 @@
 {
-  "scannedAt": 1798056377187,
-  "generatedAt": "2026-12-23T20:06:43.022Z",
+  "scannedAt": 1798071107381,
+  "generatedAt": "2026-12-24T00:12:13.441Z",
   "count": 11,
   "bosses": [
     {
@@ -43,6 +43,19 @@
       "remainingMs": null
     },
     {
+      "id": "lotus_maw_matriarch",
+      "name": "Lotus Maw Matriarch",
+      "map": "Lotus Hollow",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
+      "state": "alive",
+      "level": 40,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
       "id": "aurora_antler_regent",
       "name": "Aurora Antler Regent",
       "map": "Aurora Hollow",
@@ -69,17 +82,43 @@
       "remainingMs": null
     },
     {
+      "id": "opal_weaver_queen",
+      "name": "Opal Weaver Queen",
+      "map": "Opalweb Grotto",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
+      "state": "alive",
+      "level": 80,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
       "id": "sky_sentinel",
       "name": "Sky Sentinel",
       "map": "Cloudspire Ruins",
       "channel": 10,
       "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
-      "state": "dead",
+      "state": "alive",
       "level": 72,
       "killer": null,
-      "respawnAt": 1798056418749,
-      "intervalMs": 1200001,
-      "remainingMs": 16149
+      "respawnAt": null,
+      "intervalMs": 1200000,
+      "remainingMs": null
+    },
+    {
+      "id": "vale_keeper",
+      "name": "Vale Keeper",
+      "map": "Ancient Ruins",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_keeper/idle/0.png",
+      "state": "alive",
+      "level": 22,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 1200000,
+      "remainingMs": null
     },
     {
       "id": "dusk_herald",
@@ -90,22 +129,9 @@
       "state": "dead",
       "level": 47,
       "killer": null,
-      "respawnAt": 1798056471829,
-      "intervalMs": 1200001,
-      "remainingMs": 71728
-    },
-    {
-      "id": "vale_keeper",
-      "name": "Vale Keeper",
-      "map": "Ancient Ruins",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_keeper/idle/0.png",
-      "state": "dead",
-      "level": 22,
-      "killer": null,
-      "respawnAt": 1798057136163,
-      "intervalMs": 1199148,
-      "remainingMs": 753882
+      "respawnAt": 1798071486026,
+      "intervalMs": 1200002,
+      "remainingMs": 355539
     },
     {
       "id": "vale_warden",
@@ -116,35 +142,9 @@
       "state": "dead",
       "level": 99,
       "killer": "ChiCkie.",
-      "respawnAt": 1798060179563,
+      "respawnAt": 1798072380232,
       "intervalMs": 10800000,
-      "remainingMs": 3782018
-    },
-    {
-      "id": "lotus_maw_matriarch",
-      "name": "Lotus Maw Matriarch",
-      "map": "Lotus Hollow",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
-      "state": "dead",
-      "level": 40,
-      "killer": "SAY",
-      "respawnAt": 1798061328852,
-      "intervalMs": 10800000,
-      "remainingMs": 4941433
-    },
-    {
-      "id": "opal_weaver_queen",
-      "name": "Opal Weaver Queen",
-      "map": "Opalweb Grotto",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
-      "state": "dead",
-      "level": 80,
-      "killer": "ดุ๊ยดุ่ย",
-      "respawnAt": 1798063973509,
-      "intervalMs": 10800000,
-      "remainingMs": 7578512
+      "remainingMs": 1252272
     }
   ],
   "worldBoss": {
