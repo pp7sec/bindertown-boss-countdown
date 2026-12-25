@@ -1,21 +1,8 @@
 {
-  "scannedAt": 1798168924748,
-  "generatedAt": "2026-12-25T03:22:33.192Z",
+  "scannedAt": 1798195772086,
+  "generatedAt": "2026-12-25T10:49:56.800Z",
   "count": 11,
   "bosses": [
-    {
-      "id": "bloom_crowned_stag",
-      "name": "Bloom Crowned Stag",
-      "map": "Bloomcrown Glade",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
-      "state": "alive",
-      "level": 25,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
     {
       "id": "prism_shell_sovereign",
       "name": "Prism Shell Sovereign",
@@ -24,6 +11,19 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
       "state": "alive",
       "level": 25,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "cinder_plume_roc",
+      "name": "Cinder Plume Roc",
+      "map": "Cinder Eyrie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "state": "alive",
+      "level": 36,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -43,13 +43,13 @@
       "remainingMs": null
     },
     {
-      "id": "aurora_antler_regent",
-      "name": "Aurora Antler Regent",
-      "map": "Aurora Hollow",
+      "id": "tempest_kite_empress",
+      "name": "Tempest Kite Empress",
+      "map": "Tempest Aerie",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/aurora_antler_regent/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/tempest_kite_empress/idle/0.png",
       "state": "alive",
-      "level": 58,
+      "level": 70,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -108,30 +108,17 @@
       "remainingMs": null
     },
     {
-      "id": "cinder_plume_roc",
-      "name": "Cinder Plume Roc",
-      "map": "Cinder Eyrie",
+      "id": "bloom_crowned_stag",
+      "name": "Bloom Crowned Stag",
+      "map": "Bloomcrown Glade",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
       "state": "dead",
-      "level": 36,
-      "killer": "PRAME",
-      "respawnAt": 1798169632278,
+      "level": 25,
+      "killer": "Rc100",
+      "respawnAt": 1798199454995,
       "intervalMs": 10800000,
-      "remainingMs": 699072
-    },
-    {
-      "id": "tempest_kite_empress",
-      "name": "Tempest Kite Empress",
-      "map": "Tempest Aerie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/tempest_kite_empress/idle/0.png",
-      "state": "dead",
-      "level": 70,
-      "killer": "ถั่วลิสง",
-      "respawnAt": 1798171843860,
-      "intervalMs": 10800000,
-      "remainingMs": 2902349
+      "remainingMs": 3680452
     },
     {
       "id": "vale_warden",
@@ -142,22 +129,35 @@
       "state": "dead",
       "level": 99,
       "killer": "ChiCkie.",
-      "respawnAt": 1798177102007,
+      "respawnAt": 1798202004470,
       "intervalMs": 10800000,
-      "remainingMs": 8154924
+      "remainingMs": 6212958
+    },
+    {
+      "id": "aurora_antler_regent",
+      "name": "Aurora Antler Regent",
+      "map": "Aurora Hollow",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/aurora_antler_regent/idle/0.png",
+      "state": "dead",
+      "level": 58,
+      "killer": "49ก่ะมีจัย",
+      "respawnAt": 1798203965180,
+      "intervalMs": 10800000,
+      "remainingMs": 8180890
     }
   ],
   "worldBoss": {
-    "id": "wbn-1798189200000",
+    "id": "wbn-1798212600000",
     "state": "idle",
-    "startAt": 1798189200000,
+    "startAt": 1798212600000,
     "endsAt": 0,
-    "nextAt": 1798189200000,
+    "nextAt": 1798212600000,
     "fighters": 0
   },
   "worldBossLast": {
-    "at": 1798126670613,
-    "seconds": 469,
-    "fighters": 239
+    "at": 1798189680748,
+    "seconds": 479,
+    "fighters": 199
   }
 }
