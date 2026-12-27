@@ -1,21 +1,8 @@
 {
-  "scannedAt": 1798325550184,
-  "generatedAt": "2026-12-26T22:52:57.343Z",
+  "scannedAt": 1798336828518,
+  "generatedAt": "2026-12-27T02:00:56.886Z",
   "count": 11,
   "bosses": [
-    {
-      "id": "bloom_crowned_stag",
-      "name": "Bloom Crowned Stag",
-      "map": "Bloomcrown Glade",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
-      "state": "alive",
-      "level": 25,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
     {
       "id": "prism_shell_sovereign",
       "name": "Prism Shell Sovereign",
@@ -24,6 +11,19 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
       "state": "alive",
       "level": 25,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "cinder_plume_roc",
+      "name": "Cinder Plume Roc",
+      "map": "Cinder Eyrie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "state": "alive",
+      "level": 36,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -69,32 +69,6 @@
       "remainingMs": null
     },
     {
-      "id": "opal_weaver_queen",
-      "name": "Opal Weaver Queen",
-      "map": "Opalweb Grotto",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
-      "state": "alive",
-      "level": 80,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
-    {
-      "id": "vale_warden",
-      "name": "Vale Warden",
-      "map": "Warden's Seat",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
-      "state": "alive",
-      "level": 99,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
-    {
       "id": "sky_sentinel",
       "name": "Sky Sentinel",
       "map": "Cloudspire Ruins",
@@ -113,12 +87,12 @@
       "map": "Ancient Ruins",
       "channel": 10,
       "sprite": "https://play.bindertowngame.com/sprites/mob/vale_keeper/idle/0.png",
-      "state": "alive",
+      "state": "dead",
       "level": 22,
       "killer": null,
-      "respawnAt": null,
-      "intervalMs": 1200000,
-      "remainingMs": null
+      "respawnAt": 1798337652327,
+      "intervalMs": 1199445,
+      "remainingMs": 818227
     },
     {
       "id": "dusk_herald",
@@ -129,22 +103,48 @@
       "state": "dead",
       "level": 47,
       "killer": null,
-      "respawnAt": 1798325608008,
-      "intervalMs": 1200000,
-      "remainingMs": 33799
+      "respawnAt": 1798337680905,
+      "intervalMs": 1199999,
+      "remainingMs": 827290
     },
     {
-      "id": "cinder_plume_roc",
-      "name": "Cinder Plume Roc",
-      "map": "Cinder Eyrie",
+      "id": "vale_warden",
+      "name": "Vale Warden",
+      "map": "Warden's Seat",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
       "state": "dead",
-      "level": 36,
-      "killer": "ผัวตบยังหลบทัน",
-      "respawnAt": 1798330971168,
+      "level": 99,
+      "killer": "ChiCkie.",
+      "respawnAt": 1798346062916,
       "intervalMs": 10800000,
-      "remainingMs": 5412966
+      "remainingMs": 9212070
+    },
+    {
+      "id": "bloom_crowned_stag",
+      "name": "Bloom Crowned Stag",
+      "map": "Bloomcrown Glade",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
+      "state": "dead",
+      "level": 25,
+      "killer": "Glacier",
+      "respawnAt": 1798347086631,
+      "intervalMs": 10800000,
+      "remainingMs": 10255304
+    },
+    {
+      "id": "opal_weaver_queen",
+      "name": "Opal Weaver Queen",
+      "map": "Opalweb Grotto",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
+      "state": "dead",
+      "level": 80,
+      "killer": "ChiCkie.",
+      "respawnAt": 1798347265557,
+      "intervalMs": 10800000,
+      "remainingMs": 10417497
     }
   ],
   "worldBoss": {
