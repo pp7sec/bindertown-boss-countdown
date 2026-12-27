@@ -1,6 +1,6 @@
 {
-  "scannedAt": 1798401409534,
-  "generatedAt": "2026-12-27T19:57:13.904Z",
+  "scannedAt": 1798413882938,
+  "generatedAt": "2026-12-27T23:25:10.916Z",
   "count": 11,
   "bosses": [
     {
@@ -11,6 +11,32 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
       "state": "alive",
       "level": 25,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "cinder_plume_roc",
+      "name": "Cinder Plume Roc",
+      "map": "Cinder Eyrie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "state": "alive",
+      "level": 36,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "lotus_maw_matriarch",
+      "name": "Lotus Maw Matriarch",
+      "map": "Lotus Hollow",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
+      "state": "alive",
+      "level": 40,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -50,6 +76,19 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
       "state": "alive",
       "level": 80,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "vale_warden",
+      "name": "Vale Warden",
+      "map": "Warden's Seat",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
+      "state": "alive",
+      "level": 99,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -102,49 +141,10 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
       "state": "dead",
       "level": 25,
-      "killer": "KSPat",
-      "respawnAt": 1798402990572,
+      "killer": "Bai Chan",
+      "respawnAt": 1798422346817,
       "intervalMs": 10800000,
-      "remainingMs": 1578593
-    },
-    {
-      "id": "lotus_maw_matriarch",
-      "name": "Lotus Maw Matriarch",
-      "map": "Lotus Hollow",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
-      "state": "dead",
-      "level": 40,
-      "killer": "นักฆ่าหน้ามืด",
-      "respawnAt": 1798405504819,
-      "intervalMs": 10800000,
-      "remainingMs": 4085699
-    },
-    {
-      "id": "cinder_plume_roc",
-      "name": "Cinder Plume Roc",
-      "map": "Cinder Eyrie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
-      "state": "dead",
-      "level": 36,
-      "killer": "นักฆ่าหน้ามืด",
-      "respawnAt": 1798406179708,
-      "intervalMs": 10800000,
-      "remainingMs": 4762984
-    },
-    {
-      "id": "vale_warden",
-      "name": "Vale Warden",
-      "map": "Warden's Seat",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
-      "state": "dead",
-      "level": 99,
-      "killer": "ChiCkie.",
-      "respawnAt": 1798409737144,
-      "intervalMs": 10800000,
-      "remainingMs": 8308426
+      "remainingMs": 8461097
     }
   ],
   "worldBoss": {
