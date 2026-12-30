@@ -1,6 +1,6 @@
 {
-  "scannedAt": 1798590320014,
-  "generatedAt": "2026-12-30T00:25:45.880Z",
+  "scannedAt": 1798613715548,
+  "generatedAt": "2026-12-30T06:55:41.443Z",
   "count": 11,
   "bosses": [
     {
@@ -11,19 +11,6 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/prism_shell_sovereign/idle/0.png",
       "state": "alive",
       "level": 25,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
-    {
-      "id": "cinder_plume_roc",
-      "name": "Cinder Plume Roc",
-      "map": "Cinder Eyrie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
-      "state": "alive",
-      "level": 36,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -141,10 +128,23 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
       "state": "dead",
       "level": 25,
-      "killer": "mamamoodeng",
-      "respawnAt": 1798598477837,
+      "killer": "K2o",
+      "respawnAt": 1798616886805,
       "intervalMs": 10800000,
-      "remainingMs": 8155234
+      "remainingMs": 3168628
+    },
+    {
+      "id": "cinder_plume_roc",
+      "name": "Cinder Plume Roc",
+      "map": "Cinder Eyrie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "state": "dead",
+      "level": 36,
+      "killer": "Inrealize",
+      "respawnAt": 1798617561441,
+      "intervalMs": 10800000,
+      "remainingMs": 3838188
     }
   ],
   "worldBoss": {
