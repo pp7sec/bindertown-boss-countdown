@@ -1,8 +1,21 @@
 {
-  "scannedAt": 1798642020819,
-  "generatedAt": "2026-12-30T14:47:25.226Z",
+  "scannedAt": 1798664121805,
+  "generatedAt": "2026-12-30T20:55:46.216Z",
   "count": 11,
   "bosses": [
+    {
+      "id": "bloom_crowned_stag",
+      "name": "Bloom Crowned Stag",
+      "map": "Bloomcrown Glade",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
+      "state": "alive",
+      "level": 25,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
     {
       "id": "prism_shell_sovereign",
       "name": "Prism Shell Sovereign",
@@ -56,6 +69,32 @@
       "remainingMs": null
     },
     {
+      "id": "opal_weaver_queen",
+      "name": "Opal Weaver Queen",
+      "map": "Opalweb Grotto",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
+      "state": "alive",
+      "level": 80,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
+      "id": "vale_warden",
+      "name": "Vale Warden",
+      "map": "Warden's Seat",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
+      "state": "alive",
+      "level": 99,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 10800000,
+      "remainingMs": null
+    },
+    {
       "id": "dusk_herald",
       "name": "Dusk Herald",
       "map": "Duskgate Pass",
@@ -95,45 +134,6 @@
       "remainingMs": null
     },
     {
-      "id": "vale_warden",
-      "name": "Vale Warden",
-      "map": "Warden's Seat",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
-      "state": "dead",
-      "level": 99,
-      "killer": "ChiCkie.",
-      "respawnAt": 1798644353142,
-      "intervalMs": 10800000,
-      "remainingMs": 2313093
-    },
-    {
-      "id": "bloom_crowned_stag",
-      "name": "Bloom Crowned Stag",
-      "map": "Bloomcrown Glade",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
-      "state": "dead",
-      "level": 25,
-      "killer": "ตามตอแย",
-      "respawnAt": 1798645831647,
-      "intervalMs": 10800000,
-      "remainingMs": 3808386
-    },
-    {
-      "id": "opal_weaver_queen",
-      "name": "Opal Weaver Queen",
-      "map": "Opalweb Grotto",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
-      "state": "dead",
-      "level": 80,
-      "killer": "ChiCkie.",
-      "respawnAt": 1798646663090,
-      "intervalMs": 10800000,
-      "remainingMs": 4625414
-    },
-    {
       "id": "tempest_kite_empress",
       "name": "Tempest Kite Empress",
       "map": "Tempest Aerie",
@@ -141,23 +141,23 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/tempest_kite_empress/idle/0.png",
       "state": "dead",
       "level": 70,
-      "killer": "ผัวตบยังหลบทัน",
-      "respawnAt": 1798652723695,
+      "killer": "tunwa",
+      "respawnAt": 1798664189492,
       "intervalMs": 10800000,
-      "remainingMs": 10688436
+      "remainingMs": 53248
     }
   ],
   "worldBoss": {
-    "id": "wbn-1798644600000",
+    "id": "wbn-1798707600000",
     "state": "idle",
-    "startAt": 1798644600000,
+    "startAt": 1798707600000,
     "endsAt": 0,
-    "nextAt": 1798644600000,
+    "nextAt": 1798707600000,
     "fighters": 0
   },
   "worldBossLast": {
-    "at": 1798621674024,
-    "seconds": 472,
-    "fighters": 203
+    "at": 1798645067952,
+    "seconds": 466,
+    "fighters": 254
   }
 }
