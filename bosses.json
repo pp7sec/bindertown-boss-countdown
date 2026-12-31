@@ -1,21 +1,8 @@
 {
-  "scannedAt": 1798704291244,
-  "generatedAt": "2026-12-31T08:05:19.409Z",
+  "scannedAt": 1798733865158,
+  "generatedAt": "2026-12-31T16:18:11.860Z",
   "count": 11,
   "bosses": [
-    {
-      "id": "bloom_crowned_stag",
-      "name": "Bloom Crowned Stag",
-      "map": "Bloomcrown Glade",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
-      "state": "alive",
-      "level": 25,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
     {
       "id": "prism_shell_sovereign",
       "name": "Prism Shell Sovereign",
@@ -95,19 +82,6 @@
       "remainingMs": null
     },
     {
-      "id": "sky_sentinel",
-      "name": "Sky Sentinel",
-      "map": "Cloudspire Ruins",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
-      "state": "alive",
-      "level": 72,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 1200000,
-      "remainingMs": null
-    },
-    {
       "id": "vale_keeper",
       "name": "Vale Keeper",
       "map": "Ancient Ruins",
@@ -121,17 +95,30 @@
       "remainingMs": null
     },
     {
-      "id": "vale_warden",
-      "name": "Vale Warden",
-      "map": "Warden's Seat",
+      "id": "sky_sentinel",
+      "name": "Sky Sentinel",
+      "map": "Cloudspire Ruins",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
       "state": "dead",
-      "level": 99,
-      "killer": "ChiCkie.",
-      "respawnAt": 1798705264805,
+      "level": 72,
+      "killer": null,
+      "respawnAt": 1798734789330,
+      "intervalMs": 1200001,
+      "remainingMs": 897930
+    },
+    {
+      "id": "bloom_crowned_stag",
+      "name": "Bloom Crowned Stag",
+      "map": "Bloomcrown Glade",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
+      "state": "dead",
+      "level": 25,
+      "killer": "7เข้",
+      "respawnAt": 1798737351236,
       "intervalMs": 10800000,
-      "remainingMs": 951434
+      "remainingMs": 3483388
     },
     {
       "id": "opal_weaver_queen",
@@ -142,22 +129,35 @@
       "state": "dead",
       "level": 80,
       "killer": "ChiCkie.",
-      "respawnAt": 1798705906621,
+      "respawnAt": 1798738332850,
       "intervalMs": 10800000,
-      "remainingMs": 1595993
+      "remainingMs": 4449293
+    },
+    {
+      "id": "vale_warden",
+      "name": "Vale Warden",
+      "map": "Warden's Seat",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
+      "state": "dead",
+      "level": 99,
+      "killer": "ฟิ้วฟับ-ปิ๊บปิ๊บ",
+      "respawnAt": 1798741200386,
+      "intervalMs": 10800000,
+      "remainingMs": 7314240
     }
   ],
   "worldBoss": {
-    "id": "wbn-1798707600000",
+    "id": "wbn-1798795800000",
     "state": "idle",
-    "startAt": 1798707600000,
+    "startAt": 1798795800000,
     "endsAt": 0,
-    "nextAt": 1798707600000,
+    "nextAt": 1798795800000,
     "fighters": 0
   },
   "worldBossLast": {
-    "at": 1798645067952,
-    "seconds": 466,
-    "fighters": 254
+    "at": 1798731462138,
+    "seconds": 460,
+    "fighters": 189
   }
 }
