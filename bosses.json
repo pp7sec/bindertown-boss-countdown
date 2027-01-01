@@ -1,6 +1,6 @@
 {
-  "scannedAt": 1798796882161,
-  "generatedAt": "2027-01-01T09:48:29.050Z",
+  "scannedAt": 1798825572603,
+  "generatedAt": "2027-01-01T17:46:40.753Z",
   "count": 11,
   "bosses": [
     {
@@ -17,39 +17,26 @@
       "remainingMs": null
     },
     {
-      "id": "lotus_maw_matriarch",
-      "name": "Lotus Maw Matriarch",
-      "map": "Lotus Hollow",
+      "id": "opal_weaver_queen",
+      "name": "Opal Weaver Queen",
+      "map": "Opalweb Grotto",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
       "state": "alive",
-      "level": 40,
+      "level": 80,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
       "remainingMs": null
     },
     {
-      "id": "aurora_antler_regent",
-      "name": "Aurora Antler Regent",
-      "map": "Aurora Hollow",
+      "id": "vale_warden",
+      "name": "Vale Warden",
+      "map": "Warden's Seat",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/aurora_antler_regent/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
       "state": "alive",
-      "level": 58,
-      "killer": null,
-      "respawnAt": null,
-      "intervalMs": 10800000,
-      "remainingMs": null
-    },
-    {
-      "id": "tempest_kite_empress",
-      "name": "Tempest Kite Empress",
-      "map": "Tempest Aerie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/tempest_kite_empress/idle/0.png",
-      "state": "alive",
-      "level": 70,
+      "level": 99,
       "killer": null,
       "respawnAt": null,
       "intervalMs": 10800000,
@@ -69,6 +56,19 @@
       "remainingMs": null
     },
     {
+      "id": "sky_sentinel",
+      "name": "Sky Sentinel",
+      "map": "Cloudspire Ruins",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
+      "state": "alive",
+      "level": 72,
+      "killer": null,
+      "respawnAt": null,
+      "intervalMs": 1200000,
+      "remainingMs": null
+    },
+    {
       "id": "vale_keeper",
       "name": "Vale Keeper",
       "map": "Ancient Ruins",
@@ -82,56 +82,17 @@
       "remainingMs": null
     },
     {
-      "id": "sky_sentinel",
-      "name": "Sky Sentinel",
-      "map": "Cloudspire Ruins",
+      "id": "tempest_kite_empress",
+      "name": "Tempest Kite Empress",
+      "map": "Tempest Aerie",
       "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/sky_sentinel/idle/0.png",
+      "sprite": "https://play.bindertowngame.com/sprites/mob/tempest_kite_empress/idle/0.png",
       "state": "dead",
-      "level": 72,
-      "killer": null,
-      "respawnAt": 1798798021910,
-      "intervalMs": 1200000,
-      "remainingMs": 1113319
-    },
-    {
-      "id": "cinder_plume_roc",
-      "name": "Cinder Plume Roc",
-      "map": "Cinder Eyrie",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
-      "state": "dead",
-      "level": 36,
-      "killer": "7เข้",
-      "respawnAt": 1798799000776,
+      "level": 70,
+      "killer": "Kenova",
+      "respawnAt": 1798830150304,
       "intervalMs": 10800000,
-      "remainingMs": 2110635
-    },
-    {
-      "id": "vale_warden",
-      "name": "Vale Warden",
-      "map": "Warden's Seat",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/vale_warden/idle/0.png",
-      "state": "dead",
-      "level": 99,
-      "killer": "ChiCkie.",
-      "respawnAt": 1798803021408,
-      "intervalMs": 10800000,
-      "remainingMs": 6118034
-    },
-    {
-      "id": "opal_weaver_queen",
-      "name": "Opal Weaver Queen",
-      "map": "Opalweb Grotto",
-      "channel": 10,
-      "sprite": "https://play.bindertowngame.com/sprites/mob/opal_weaver_queen/idle/0.png",
-      "state": "dead",
-      "level": 80,
-      "killer": "ChiCkie.",
-      "respawnAt": 1798803684338,
-      "intervalMs": 10800000,
-      "remainingMs": 6783567
+      "remainingMs": 4561105
     },
     {
       "id": "bloom_crowned_stag",
@@ -141,23 +102,62 @@
       "sprite": "https://play.bindertowngame.com/sprites/mob/bloom_crowned_stag/idle/0.png",
       "state": "dead",
       "level": 25,
-      "killer": "7เข้",
-      "respawnAt": 1798806250190,
+      "killer": "Kenova",
+      "respawnAt": 1798830929879,
       "intervalMs": 10800000,
-      "remainingMs": 9365320
+      "remainingMs": 5354494
+    },
+    {
+      "id": "cinder_plume_roc",
+      "name": "Cinder Plume Roc",
+      "map": "Cinder Eyrie",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/cinder_plume_roc/idle/0.png",
+      "state": "dead",
+      "level": 36,
+      "killer": "REDPORKS",
+      "respawnAt": 1798831650515,
+      "intervalMs": 10800000,
+      "remainingMs": 6069597
+    },
+    {
+      "id": "lotus_maw_matriarch",
+      "name": "Lotus Maw Matriarch",
+      "map": "Lotus Hollow",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/lotus_maw_matriarch/idle/0.png",
+      "state": "dead",
+      "level": 40,
+      "killer": "LolLiiPopp",
+      "respawnAt": 1798831762506,
+      "intervalMs": 10800000,
+      "remainingMs": 6178818
+    },
+    {
+      "id": "aurora_antler_regent",
+      "name": "Aurora Antler Regent",
+      "map": "Aurora Hollow",
+      "channel": 10,
+      "sprite": "https://play.bindertowngame.com/sprites/mob/aurora_antler_regent/idle/0.png",
+      "state": "dead",
+      "level": 58,
+      "killer": "REDPORKS",
+      "respawnAt": 1798832510346,
+      "intervalMs": 10800000,
+      "remainingMs": 6923890
     }
   ],
   "worldBoss": {
-    "id": "wbn-1798817400000",
+    "id": "wbn-1798882200000",
     "state": "idle",
-    "startAt": 1798817400000,
+    "startAt": 1798882200000,
     "endsAt": 0,
-    "nextAt": 1798817400000,
+    "nextAt": 1798882200000,
     "fighters": 0
   },
   "worldBossLast": {
-    "at": 1798796274798,
-    "seconds": 473,
-    "fighters": 199
+    "at": 1798817857041,
+    "seconds": 455,
+    "fighters": 258
   }
 }
